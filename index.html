@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maison Royale | Fine Dining em Luanda, Angola</title>
+  <meta name="description" content="Maison Royale: restaurante de alta cozinha em Luanda. Menu de autor, cave de vinhos, eventos privados e reservas por WhatsApp. Website de demonstração.">
+  <meta name="theme-color" content="#090909">
+  <!-- Substituir pelo endereço final quando o site estiver publicado -->
+  <link rel="canonical" href="https://maison-royale-demo.netlify.app/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_AO">
+  <meta property="og:title" content="Maison Royale | Fine Dining em Luanda">
+  <meta property="og:description" content="A arte de transformar momentos em experiências.">
+  <meta property="og:image" content="https://maison-royale-demo.netlify.app/assets/og-image.png">
+  <meta property="og:url" content="https://maison-royale-demo.netlify.app/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Maison Royale",
+    "description": "Restaurante fictício de alta cozinha em Luanda (website de demonstração).",
+    "servesCuisine": "Contemporânea",
+    "priceRange": "KzKzKzKz",
+    "address": { "@type": "PostalAddress", "addressLocality": "Luanda", "addressCountry": "AO" }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+
+  <header class="site-header" id="topo">
+    <div class="header-inner">
+      <a class="logo" href="#topo" aria-label="Maison Royale, voltar ao início">Maison Royale</a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu de navegação">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Principal">
+        <ul class="nav-list">
+          <li><a href="#sobre">Sobre nós</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#experiencia">Experiência</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#contactos">Contactos</a></li>
+          <li class="nav-cta"><a class="btn btn--small" href="#reservas">Reservar mesa</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" data-parallax-hero>
+        <picture>
+          <source media="(max-width: 700px)" srcset="assets/img/hero-mobile.svg" width="900" height="1400">
+          <img src="assets/img/hero-desktop.svg" width="1920" height="1080" alt="Prato de alta cozinha servido sobre mesa escura, com molho de vinho tinto e folha de ouro" fetchpriority="high">
+        </picture>
+      </div>
+      <div class="hero-shade" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <h1 id="hero-title" class="hero-title">
+          <span class="line"><span class="line-inner">Maison</span></span>
+          <span class="line"><span class="line-inner">Royale</span></span>
+        </h1>
+        <p class="hero-tagline">A arte de transformar momentos em experiências.</p>
+        <div class="hero-actions">
+          <a class="btn btn--solid" href="#menu">Explorar Menu</a>
+          <a class="btn" href="#reservas">Reservar Mesa</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE NÓS -->
+    <section class="section about" id="sobre" aria-labelledby="sobre-title">
+      <div class="container about-grid">
+        <div class="about-images">
+          <figure class="frame frame--tall reveal">
+            <div class="frame-inner" data-parallax="0.06">
+              <img src="assets/img/sobre-interior.svg" width="900" height="1100" loading="lazy" decoding="async" alt="Sala do restaurante com arcos dourados e candeeiros suspensos">
+            </div>
+          </figure>
+          <figure class="frame frame--small reveal">
+            <div class="frame-inner" data-parallax="-0.05">
+              <img src="assets/img/sobre-mesa.svg" width="800" height="600" loading="lazy" decoding="async" alt="Mesa posta com prato de peixe e talheres dourados">
+            </div>
+          </figure>
+        </div>
+
+        <div class="about-text">
+          <h2 id="sobre-title" class="section-title" data-split>Uma mesa que pede tempo</h2>
+          <p class="lead reveal">A Maison Royale nasceu da vontade de servir Luanda com a calma de uma grande casa e a precisão de uma cozinha de autor.</p>
+          <p class="reveal">Cada prato parte de produto fresco, trabalhado com técnica clássica e leitura contemporânea. O peixe chega da costa, a carne é maturada na casa e a cave reúne rótulos escolhidos pelo nosso sommelier para acompanhar cada momento da noite.</p>
+          <p class="reveal">O serviço é discreto, a luz é baixa e o ritmo é o da sua conversa. Vem para jantar e fica para a sobremesa.</p>
+          <dl class="facts reveal">
+            <div><dt>Lugares</dt><dd>48 à mesa</dd></div>
+            <div><dt>Cave</dt><dd>120 rótulos</dd></div>
+            <div><dt>Menu de degustação</dt><dd>7 momentos</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="section menu" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="menu-title" class="section-title" data-split>O nosso menu</h2>
+          <p class="demo-note reveal"><span class="demo-dot" aria-hidden="true"></span>Pratos e preços fictícios, apenas para demonstração.</p>
+        </div>
+
+        <div class="tabs reveal">
+          <div class="tablist" role="tablist" aria-label="Categorias do menu">
+            <button class="tab" role="tab" id="tab-entradas" aria-selected="true" aria-controls="panel-entradas" type="button">Entradas</button>
+            <button class="tab" role="tab" id="tab-pratos" aria-selected="false" aria-controls="panel-pratos" tabindex="-1" type="button">Pratos principais</button>
+            <button class="tab" role="tab" id="tab-sobremesas" aria-selected="false" aria-controls="panel-sobremesas" tabindex="-1" type="button">Sobremesas</button>
+            <button class="tab" role="tab" id="tab-bebidas" aria-selected="false" aria-controls="panel-bebidas" tabindex="-1" type="button">Bebidas</button>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="panel-entradas" aria-labelledby="tab-entradas" tabindex="0">
+            <ul class="dishes">
+              <li class="dish"><div class="dish-row"><h3>Carpaccio de garoupa</h3><span class="leader" aria-hidden="true"></span><span class="price">14.500 Kz</span></div><p>Limão, flor de sal, azeite de ervas e flores comestíveis.</p></li>
+              <li class="dish"><div class="dish-row"><h3>Tartare de novilho</h3><span class="leader" aria-hidden="true"></span><span class="price">16.800 Kz</span></div><p>Gema curada, alcaparras, torrada de pão de milho.</p></li>
+              <li class="dish"><div class="dish-row"><h3>Creme de mandioca</h3><span class="leader" aria-hidden="true"></span><span class="price">11.200 Kz</span></div><p>Camarão salteado, óleo de coentros e crocante de funge.</p></li>
+              <li class="dish"><div class="dish-row"><h3>Vieiras douradas</h3><span class="leader" aria-hidden="true"></span><span class="price">19.500 Kz</span></div><p>Puré de abóbora, manteiga noisette e folha de ouro.</p></li>
+            </ul>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="panel-pratos" aria-labelledby="tab-pratos" tabindex="0" hidden>
+            <ul class="dishes">
+              <li class="dish"><div class="dish-row"><h3>Lombo de vaca maturada</h3><span class="leader" aria-hidden="true"></span><span class="price">32.000 Kz</span></div><p>Redução de vinho tinto, puré de batata-doce e legumes assados.</p></li>
+              <li class="dish"><div class="dish-row"><h3>Garoupa selada</h3><span class="leader" aria-hidden="true"></span><span class="price">28.500 Kz</span></div><p>Molho de manteiga e limão, arroz selvagem e espargos.</p></li>
+              <li class="dish"><div class="dish-row"><h3>Risotto de lagosta</h3><span class="leader" aria-hidden="true"></span><span class="price">36.000 Kz</span></div><p>Caldo de crustáceos, açafrão e raspas de limão.</p></li>
+              <li class="dish"><div class="dish-row"><h3>Pato com mel e especiarias</h3><span class="leader" aria-hidden="true"></span><span class="price">30.500 Kz</span></div><p>Peito rosado, purê de maçã assada e jus de laranja.</p></li>
+            </ul>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="panel-sobremesas" aria-labelledby="tab-sobremesas" tabindex="0" hidden>
+            <ul class="dishes">
+              <li class="dish"><div class="dish-row"><h3>Chocolate 70%</h3><span class="leader" aria-hidden="true"></span><span class="price">10.500 Kz</span></div><p>Ganache morna, sal marinho e folha de ouro.</p></li>
+              <li class="dish"><div class="dish-row"><h3>Crème brûlée de maracujá</h3><span class="leader" aria-hidden="true"></span><span class="price">9.800 Kz</span></div><p>Natas, baunilha e crosta de açúcar queimado.</p></li>
+              <li class="dish"><div class="dish-row"><h3>Tarte fina de manga</h3><span class="leader" aria-hidden="true"></span><span class="price">9.500 Kz</span></div><p>Massa folhada, gelado de baunilha e lima.</p></li>
+              <li class="dish"><div class="dish-row"><h3>Seleção de queijos</h3><span class="leader" aria-hidden="true"></span><span class="price">15.000 Kz</span></div><p>Três queijos, compota de figo e frutos secos.</p></li>
+            </ul>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="panel-bebidas" aria-labelledby="tab-bebidas" tabindex="0" hidden>
+            <ul class="dishes">
+              <li class="dish"><div class="dish-row"><h3>Cocktail Royale</h3><span class="leader" aria-hidden="true"></span><span class="price">8.500 Kz</span></div><p>Gin, hibisco, espumante e casca de laranja.</p></li>
+              <li class="dish"><div class="dish-row"><h3>Vinho tinto da casa (taça)</h3><span class="leader" aria-hidden="true"></span><span class="price">6.500 Kz</span></div><p>Seleção do sommelier, que muda com o prato do dia.</p></li>
+              <li class="dish"><div class="dish-row"><h3>Café de especialidade</h3><span class="leader" aria-hidden="true"></span><span class="price">2.800 Kz</span></div><p>Grão de origem única, moído no momento.</p></li>
+              <li class="dish"><div class="dish-row"><h3>Água mineral (garrafa)</h3><span class="leader" aria-hidden="true"></span><span class="price">2.000 Kz</span></div><p>Com ou sem gás.</p></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIÊNCIA -->
+    <section class="section experience" id="experiencia" aria-labelledby="exp-title">
+      <div class="container">
+        <h2 id="exp-title" class="section-title" data-split>A experiência Maison Royale</h2>
+        <div class="exp-grid">
+          <article class="exp-item reveal">
+            <h3>Ambiente</h3>
+            <p>Arcos, luz quente e mesas afastadas o suficiente para falar baixo. Um salão pensado para jantares longos.</p>
+          </article>
+          <article class="exp-item reveal">
+            <h3>Gastronomia</h3>
+            <p>Cozinha de autor com produto de estação e técnica clássica. Menu à carta ou menu de degustação com harmonização.</p>
+          </article>
+          <article class="exp-item reveal">
+            <h3>Atendimento</h3>
+            <p>Uma equipa atenta e discreta, que conhece cada prato e cada vinho e sabe quando se aproximar da mesa.</p>
+          </article>
+          <article class="exp-item reveal">
+            <h3>Eventos privados</h3>
+            <p>Aniversários, jantares de empresa e celebrações íntimas, com menu à medida e salão reservado.</p>
+            <a class="text-link" href="#reservas" data-wa-text="Olá, Maison Royale! Gostaria de receber uma proposta para um evento privado.">Pedir proposta por WhatsApp</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section class="section gallery" id="galeria" aria-labelledby="gal-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="gal-title" class="section-title" data-split>Galeria</h2>
+          <p class="demo-note reveal"><span class="demo-dot" aria-hidden="true"></span>Ilustrações de demonstração. Substitua pelas fotografias reais do restaurante.</p>
+        </div>
+        <ul class="gallery-grid">
+          <li class="g g1 reveal"><button type="button" class="g-btn" aria-label="Ampliar: prato principal de carne"><img src="assets/img/galeria-1.svg" width="800" height="1000" loading="lazy" decoding="async" alt="Prato principal de carne com molho de vinho tinto"></button></li>
+          <li class="g g2 reveal"><button type="button" class="g-btn" aria-label="Ampliar: salão principal"><img src="assets/img/galeria-2.svg" width="1000" height="700" loading="lazy" decoding="async" alt="Salão principal com arcos e luz dourada"></button></li>
+          <li class="g g3 reveal"><button type="button" class="g-btn" aria-label="Ampliar: entrada de marisco"><img src="assets/img/galeria-3.svg" width="800" height="800" loading="lazy" decoding="async" alt="Entrada de marisco com folha de ouro"></button></li>
+          <li class="g g4 reveal"><button type="button" class="g-btn" aria-label="Ampliar: taça de vinho tinto"><img src="assets/img/galeria-4.svg" width="800" height="1000" loading="lazy" decoding="async" alt="Taça de vinho tinto sobre fundo escuro"></button></li>
+          <li class="g g5 reveal"><button type="button" class="g-btn" aria-label="Ampliar: sobremesa de chocolate"><img src="assets/img/galeria-5.svg" width="800" height="800" loading="lazy" decoding="async" alt="Sobremesa de chocolate com folha de ouro"></button></li>
+          <li class="g g6 reveal"><button type="button" class="g-btn" aria-label="Ampliar: composição de pratos"><img src="assets/img/galeria-6.svg" width="1000" height="700" loading="lazy" decoding="async" alt="Duas composições de prato em mesa de jantar"></button></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- RESERVAS -->
+    <section class="section booking" id="reservas" aria-labelledby="res-title">
+      <div class="container booking-grid">
+        <div class="booking-intro">
+          <h2 id="res-title" class="section-title" data-split>Reservar mesa</h2>
+          <p class="lead reveal">Preencha os dados e enviamos o pedido por WhatsApp. A reserva só fica confirmada quando a nossa equipa responder.</p>
+          <p class="demo-note reveal"><span class="demo-dot" aria-hidden="true"></span>Demonstração: o número de WhatsApp é um exemplo e deve ser substituído em <code>script.js</code>.</p>
+        </div>
+
+        <form class="form reveal" id="reserva-form" novalidate>
+          <div class="field">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" autocomplete="name" required aria-describedby="nome-erro">
+            <p class="error" id="nome-erro" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="telefone">Telefone</label>
+            <input type="tel" id="telefone" name="telefone" autocomplete="tel" inputmode="tel" placeholder="+244 ..." required aria-describedby="telefone-erro">
+            <p class="error" id="telefone-erro" aria-live="polite"></p>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="data">Data</label>
+              <input type="date" id="data" name="data" required aria-describedby="data-erro">
+              <p class="error" id="data-erro" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="hora">Hora</label>
+              <select id="hora" name="hora" required aria-describedby="hora-erro">
+                <option value="">Escolher</option>
+                <optgroup label="Almoço">
+                  <option>12:00</option><option>12:30</option><option>13:00</option><option>13:30</option><option>14:00</option><option>14:30</option>
+                </optgroup>
+                <optgroup label="Jantar">
+                  <option>19:00</option><option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option><option>21:30</option><option>22:00</option><option>22:30</option>
+                </optgroup>
+              </select>
+              <p class="error" id="hora-erro" aria-live="polite"></p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="pessoas">Número de pessoas</label>
+            <select id="pessoas" name="pessoas" required aria-describedby="pessoas-erro">
+              <option value="">Escolher</option>
+              <option value="1">1 pessoa</option>
+              <option value="2">2 pessoas</option>
+              <option value="3">3 pessoas</option>
+              <option value="4">4 pessoas</option>
+              <option value="5">5 pessoas</option>
+              <option value="6">6 pessoas</option>
+              <option value="7">7 pessoas</option>
+              <option value="8">8 pessoas</option>
+              <option value="mais de 8">Mais de 8 pessoas</option>
+            </select>
+            <p class="error" id="pessoas-erro" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="nota">Pedido especial <span class="optional">(opcional)</span></label>
+            <textarea id="nota" name="nota" rows="3" maxlength="300"></textarea>
+          </div>
+
+          <button class="btn btn--solid btn--block" type="submit">Enviar por WhatsApp</button>
+          <noscript><p class="error">Para enviar o pedido é necessário ativar o JavaScript.</p></noscript>
+
+          <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- CONTACTOS -->
+    <section class="section contact" id="contactos" aria-labelledby="cont-title">
+      <div class="container">
+        <h2 id="cont-title" class="section-title" data-split>Contactos</h2>
+        <div class="contact-grid">
+          <div class="contact-item reveal">
+            <h3>Onde estamos</h3>
+            <p>Luanda, Angola</p>
+            <p class="muted">Morada completa de demonstração.</p>
+          </div>
+          <div class="contact-item reveal">
+            <h3>Horário</h3>
+            <p>Terça a domingo</p>
+            <p>Almoço das 12:00 às 15:00</p>
+            <p>Jantar das 19:00 às 23:30</p>
+            <p class="muted">Fechado à segunda. Horário fictício.</p>
+          </div>
+          <div class="contact-item reveal">
+            <h3>WhatsApp</h3>
+            <p><a class="text-link" href="#reservas" data-wa-text="Olá, Maison Royale! Gostaria de pedir informações.">Iniciar conversa</a></p>
+            <p class="muted">Número de demonstração: <span data-wa-display>+244 000 000 000</span></p>
+          </div>
+          <div class="contact-item reveal">
+            <h3>Instagram</h3>
+            <p><a class="text-link" href="https://www.instagram.com/" data-instagram target="_blank" rel="noopener noreferrer">@maisonroyale.demo</a></p>
+            <p class="muted">Perfil de demonstração, a substituir.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="logo logo--footer">Maison Royale</p>
+      <p class="muted">Website de demonstração. Restaurante, pratos, preços e contactos são fictícios.</p>
+      <a class="text-link" href="#topo">Voltar ao topo</a>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <dialog class="lightbox" id="lightbox" aria-label="Imagem ampliada">
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button type="button" class="lb-btn lb-close" aria-label="Fechar imagem">Fechar</button>
+    <button type="button" class="lb-btn lb-prev" aria-label="Imagem anterior">Anterior</button>
+    <button type="button" class="lb-btn lb-next" aria-label="Imagem seguinte">Seguinte</button>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
